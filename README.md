@@ -59,7 +59,7 @@ Document-QA-Assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Kanigavsb/Document-QA-Assistant
 cd Document-QA-Assistant
 ```
 
