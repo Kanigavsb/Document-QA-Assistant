@@ -1,0 +1,16 @@
+# College Information
+
+## Admission Eligibility
+Students must complete their higher secondary education to apply for undergraduate admission.
+
+## Course Details
+The college offers Computer Science, Information Technology, Electronics and Communication Engineering, and Mechanical Engineering courses.
+
+## Library Facilities
+The college library contains textbooks, reference books, journals, and digital learning resources.
+
+## Placement Details
+The college placement cell provides career guidance, aptitude training, technical training, and interview preparation.
+
+## Hostel Facilities
+Separate hostel facilities are available for boys and girls.
