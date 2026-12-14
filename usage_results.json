@@ -1,0 +1,9 @@
+[
+    {
+        "model": "llama3.2:1b",
+        "prompt_tokens": 156,
+        "response_tokens": 17,
+        "total_tokens": 173,
+        "estimated_cost_inr": 0.0
+    }
+]
